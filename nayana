@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Your Trading Platform</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body { margin: 0; font-family: Arial, sans-serif; color: #333; }
+    header { background: #fff; padding: 20px 40px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); position: sticky; top: 0; }
+    nav { display: flex; align-items: center; justify-content: space-between; }
+    nav .logo { font-size: 1.5em; font-weight: bold; color: #0058a3; }
+    nav .menu a { margin-left: 20px; text-decoration: none; color: #333; font-weight: 500; }
+    .hero { display: flex; flex-direction: column; align-items: flex-start; padding: 80px 40px; background: #f5f8fa; }
+    .hero h1 { margin: 0 0 20px; font-size: 2.5em; color: #0058a3; }
+    .hero p { font-size: 1.1em; margin-bottom: 30px; max-width: 600px; }
+    .hero button { padding: 15px 30px; background: #0058a3; color: #fff; border: none; font-size: 1em; cursor: pointer; border-radius: 4px; }
+    .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 40px; padding: 60px 40px; }
+    .feature-card { background: #fff; padding: 30px; border-radius: 6px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+    .feature-card h3 { margin-top: 0; }
+    footer { background: #0058a3; color: #fff; padding: 40px; text-align: center; }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="logo">TradePro</div>
+      <div class="menu">
+        <a href="#">Features</a>
+        <a href="#">Pricing</a>
+        <a href="#">Learn</a>
+        <a href="#">Support</a>
+        <a href="#">Sign In</a>
+      </div>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Seamless Trading. Simplified.</h1>
+    <p>Experience a modern platform for stocks, mutual funds, and more—with intuitive tools designed to help you make smarter decisions.</p>
+    <button>Get Started</button>
+  </section>
+
+  <section class="features">
+    <div class="feature-card">
+      <h3>Intuitive Analytics</h3>
+      <p>Track performance with next‑level charting and real‑time data.</p>
+    </div>
+    <div class="feature-card">
+      <h3>Transparent Pricing</h3>
+      <p>No hidden fees—flat-rate pricing to keep things simple.</p>
+    </div>
+    <div class="feature-card">
+      <h3>Learn & Grow</h3>
+      <p>Access tutorials, articles, and community support for every step.</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 TradePro. All rights reserved.</p>
+  </footer>
+</body>
+</html>
